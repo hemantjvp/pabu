@@ -12,3 +12,4 @@ create or replace table mytab (id int);
 insert into mytab values (100);
 insert into mytab values (200);
 insert into mytab values (300);
+insert into mytab values (400);
